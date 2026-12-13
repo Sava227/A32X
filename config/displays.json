@@ -1,0 +1,18 @@
+{"devices":[
+ {"id":"a32x_pfd_l","texture":"PFD_L","w":768,"h":768},
+ {"id":"a32x_nd_l","texture":"ND_L","w":768,"h":768},
+ {"id":"a32x_ewd","texture":"ECAM_EWD","w":768,"h":768},
+ {"id":"a32x_sd","texture":"ECAM_SD","w":768,"h":768},
+ {"id":"a32x_pfd_r","texture":"PFD_R","w":768,"h":768},
+ {"id":"a32x_nd_r","texture":"ND_R","w":768,"h":768},
+ {"id":"a32x_isis","texture":"SCREEN_ISIS","w":512,"h":512},
+ {"id":"a32x_clock","texture":"SCREEN_CLOCK","w":256,"h":256},
+ {"id":"a32x_dcdu","texture":"DCDU","w":1024,"h":768},
+ {"id":"a32x_mcdu","texture":"MCDU","w":1024,"h":1024},
+ {"id":"a32x_fcu","texture":"FCU","w":1280,"h":640},
+ {"id":"a32x_rmp","texture":"RMP","w":432,"h":512},
+ {"id":"a32x_xpdr","texture":"XPDR","w":316,"h":128},
+ {"id":"a32x_rtpi","texture":"RTPI","w":338,"h":128},
+ {"id":"a32x_bat","texture":"BAT","w":256,"h":128},
+ {"id":"a32x_efb","texture":"EFB","w":1430,"h":1000}
+]}

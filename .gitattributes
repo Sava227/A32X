@@ -1,0 +1,4 @@
+output/**/*.dds filter=lfs diff=lfs merge=lfs -text
+output/**/*.obj filter=lfs diff=lfs merge=lfs -text
+output/**/*.xpl filter=lfs diff=lfs merge=lfs -text
+output/**/*.png filter=lfs diff=lfs merge=lfs -text

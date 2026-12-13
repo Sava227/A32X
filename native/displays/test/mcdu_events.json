@@ -1,0 +1,14 @@
+[{"at": 5,  "type": "h", "name": "A320_Neo_CDU_1_BTN_L1"},
+ {"at": 6,  "type": "h", "name": "A320_Neo_CDU_1_BTN_INIT"},
+ {"at": 7,  "type": "h", "name": "A320_Neo_CDU_1_BTN_L"},
+ {"at": 7.2,"type": "h", "name": "A320_Neo_CDU_1_BTN_S"},
+ {"at": 7.4,"type": "h", "name": "A320_Neo_CDU_1_BTN_Z"},
+ {"at": 7.6,"type": "h", "name": "A320_Neo_CDU_1_BTN_H"},
+ {"at": 7.8,"type": "h", "name": "A320_Neo_CDU_1_BTN_DIV"},
+ {"at": 8.0,"type": "h", "name": "A320_Neo_CDU_1_BTN_E"},
+ {"at": 8.2,"type": "h", "name": "A320_Neo_CDU_1_BTN_G"},
+ {"at": 8.4,"type": "h", "name": "A320_Neo_CDU_1_BTN_L"},
+ {"at": 8.6,"type": "h", "name": "A320_Neo_CDU_1_BTN_L"},
+ {"at": 9.0,"type": "h", "name": "A320_Neo_CDU_1_BTN_R1"},
+ {"at": 14, "type": "h", "name": "A320_Neo_CDU_1_BTN_FPLN"}
+]
